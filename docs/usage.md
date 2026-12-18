@@ -11,7 +11,7 @@ DI change, not a code change.
 Requirements
 ---
 
-- **StackExchange.Redis 4.x** (currently alpha; client-side caching is v4-only).
+- **StackExchange.Redis 4.x** (4.0.0-rc1 or later; client-side caching is v4-only).
 - **Redis 6.0+** for `CLIENT TRACKING`; RESP3 (redis 6+, enabled per connection) for push
   invalidation on the same connection. Redis 7.4+ recommended.
 - .NET Framework 4.7.2+, .NET Standard 2.0, .NET 8, or .NET 10.
